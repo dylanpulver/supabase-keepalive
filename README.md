@@ -71,3 +71,7 @@ No code changes needed.
 ## Cost
 
 $0. GitHub Actions free tier gives you 2,000 min/month. This uses ~10 min/month.
+
+---
+
+Built by [Dylan Pulver](https://dylanpulver.com), software engineer and entrepreneur in Toronto.
